@@ -107,7 +107,7 @@ Nay, I don't need one. I have my own Mercedes with chauffeur... this Mercedes. :
 | :---- | :---- |
 | Sønderjylland | https://www.visitsonderjylland.dk |
 | Sønderborg | https://www.visitsonderjylland.dk/sonderborg/velkommen-til-soenderborg |
-| Kolding | https://www.kolding.dk |
+| Aabenraa | https://www.visitsonderjylland.com/aabenraa/aabenraa |
 | Min sommerhus er i | Kruså (hvor jeg tilbringer weekenderne) |  
 | Og hvor ellers | På mange andre steder i Danmark... :-) |
 
